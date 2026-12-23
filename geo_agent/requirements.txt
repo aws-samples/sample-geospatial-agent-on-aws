@@ -5,7 +5,7 @@ s3transfer==0.19.3
 jmespath==1.0.1
 
 # Strands framework
-strands-agents[otel]==1.21.0
+strands-agents[otel]==1.48.0
 strands-agents-tools==0.8.12
 
 # Bedrock AgentCore
